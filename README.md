@@ -10,4 +10,4 @@ DNS records at the registrar (GitHub Pages):
 | A     | @    | 185.199.109.153        |
 | A     | @    | 185.199.110.153        |
 | A     | @    | 185.199.111.153        |
-| CNAME | www  | <account>.github.io    |
+| CNAME | www  | dwipddalal.github.io    |
